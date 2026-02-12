@@ -14,7 +14,10 @@ export default function App() {
     <ErrorBoundary>
       <SafeAreaProvider>
         <GameProvider>
-          <SafeAreaView style={{ flex: 1 }} edges={['top']}>
+          <SafeAreaView 
+            style={{ flex: 1 }} 
+            edges={['top', 'bottom']}
+          >
             <StatusBar style="auto" />
             <PlayScreen />
           </SafeAreaView>

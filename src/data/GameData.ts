@@ -118,7 +118,6 @@ export const EMOJIS: Record<string, {
   lines: { id: 'lines', symbol: '📏', name: 'Lines', isBase: false, category: 'materials' },
   sign: { id: 'sign', symbol: '🪧', name: 'Sign', isBase: false, category: 'materials' },
   workers: { id: 'workers', symbol: '👷', name: 'Workers', isBase: false, category: 'materials' },
-  crane: { id: 'crane', symbol: '🏗️', name: 'Crane', isBase: false, category: 'materials' },
   competition: { id: 'competition', symbol: '🏆', name: 'Competition', isBase: false, category: 'materials' },
   ball: { id: 'ball', symbol: '⚽', name: 'Ball', isBase: false, category: 'materials' },
   field: { id: 'field', symbol: '🏟️', name: 'Field', isBase: false, category: 'materials' },
@@ -567,7 +566,7 @@ export const COMBINATIONS: Combination[] = [
   // ===== VEHICLES & AUTOMOTIVE (3-5 ingredients) =====
   {
     id: 'basic_car_assembly',
-    ingredients: ['chassis', 'wheel', 'engine', 'fuel'],
+    ingredients: ['metal', 'wheel', 'engine', 'fuel'],
     result: 'car',
     description: 'Metal chassis with Wheels, Engine, and Fuel makes a Car',
     category: 'vehicles',
@@ -897,7 +896,7 @@ export const COMBINATIONS: Combination[] = [
   //Buildings & Structures (3-5 ingredients)
   {
     id: 'skyscraper_construction',
-    ingredients: ['steel', 'glass', 'concrete', 'crane'],
+    ingredients: ['steel', 'glass', 'concrete'],
     result: 'skyscraper',
     description: 'Steel, Glass, Concrete, and Elevator build Skyscraper',
     category: 'buildings',
@@ -1298,7 +1297,7 @@ export const LEVELS: Level[] = [
     packId: 'buildings',
     order: 1,
     targetEmojiId: 'skyscraper',
-    availableEmojiIds: ['metal', 'glass', 'concrete', 'energy', 'workers', 'crane'],
+    availableEmojiIds: ['metal', 'glass', 'concrete', 'energy', 'workers', 'steel'],
     maxHints: 1,
     requiredSteps: 5,
     baseScore: 400,
